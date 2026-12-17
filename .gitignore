@@ -1,0 +1,9 @@
+target/
+.mvn/
+.idea/
+.DS_Store
+data/
+*.iml
+.vscode/
+
+path_check.txt

@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #e4eefc 0%, #cbdcf5 100%);
+    min-height: 100vh;
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 380px;
+    background: #fdfdfd;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #a4c5f0;
+    box-shadow: 0 10px 30px rgba(126, 166, 218, 0.25);
+}
+
+.app-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.app-header h1 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2b579a;
+}
+
+.subtitle {
+    color: #4b6a93;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #435e80;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #adc4e0;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+    background: #fbfdff;
+}
+
+.input-group input:focus {
+    border-color: #0076a3;
+    background: #fff;
+    box-shadow: 0 0 4px rgba(2, 142, 196, 0.4);
+}
+
+.checkbox-group {
+    margin-bottom: 20px;
+    padding-left: 2px;
+}
+
+.checkbox-group label {
+    display: block;
+    font-size: 12px;
+    color: #597394;
+    margin-bottom: 6px;
+    cursor: pointer;
+}
+
+.checkbox-group input {
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+.error-message {
+    color: #d0021b;
+    font-size: 12px;
+    margin-bottom: 12px;
+    min-height: 18px;
+    text-align: center;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+button {
+    width: 130px;
+    padding: 8px 16px;
+    border: 1px solid #005a7d;
+    border-radius: 20px;
+    background: linear-gradient(180deg, #009be3 0%, #0073b6 100%);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 90, 125, 0.2);
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: linear-gradient(180deg, #02abfb 0%, #0082cf 100%);
+    box-shadow: 0 2px 6px rgba(0, 90, 125, 0.3);
+}
+
+.toggle-text {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 12px;
+    color: #597394;
+    border-top: 1px dashed #d1e1f5;
+    padding-top: 16px;
+}
+
+.toggle-text a {
+    color: #2b579a;
+    text-decoration: underline;
+}
