@@ -48,8 +48,7 @@ loginForm.addEventListener("submit", function (event) {
         const text = await response.text();
         if (response.ok) {
             if (isLoginMode) {
-                localStorage.setItem("username", text);
-                window.location.href = "chat.html";
+                showLoggedIn(text);
             } else {
                 isLoginMode = true;
                 if (formTitle) formTitle.textContent = "Willkommen zurück";
@@ -79,4 +78,23 @@ loginForm.addEventListener("submit", function (event) {
         errorMessage.textContent = "Verbindungsfehler. Bitte versuche es erneut.";
         console.error(error);
     });
+});
+
+const successView = document.getElementById("successView");
+const loggedInUser = document.getElementById("loggedInUser");
+const logoutBtn = document.getElementById("logoutBtn");
+
+function showLoggedIn(username) {
+    loggedInUser.textContent = username;
+    loginForm.hidden = true;
+    formSubtitle.hidden = true;
+    successView.hidden = false;
+}
+
+logoutBtn.addEventListener("click", function () {
+    successView.hidden = true;
+    loginForm.hidden = false;
+    formSubtitle.hidden = false;
+    loginForm.reset();
+    errorMessage.textContent = "";
 });
